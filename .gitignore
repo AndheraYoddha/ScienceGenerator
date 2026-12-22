@@ -1,58 +1,25 @@
-# See https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files for more about ignoring files.
+# Dependencies
+node_modules/
 
-# compiled output
-dist
-build
-tmp
-out-tsc
+# Build outputs
+dist/
+client/dist/
+server/dist/
 *.tsbuildinfo
-.expo
-.expo-shared
 
-# dependencies
-node_modules
-
-# environment & local secrets
+# Environment & local secrets
 .env
-.env*
+.env.*
 !.env.example
-.config/clerk/
+.config/
 *.pem
 *.key
 
-# IDEs and editors
-/.idea
-.project
-.classpath
-.c9/
-*.launch
-.settings/
-*.sublime-workspace
+# Runtime local JSON database (keep seed-sessions.json tracked!)
+server/data/sessions.json
 
-# IDE - VSCode
-.vscode/*
-!.vscode/settings.json
-!.vscode/tasks.json
-!.vscode/launch.json
-!.vscode/extensions.json
-
-# misc
-/.sass-cache
-/connect.lock
-/coverage
-/libpeerconnection.log
-npm-debug.log
-yarn-error.log
-testem.log
-/typings
-
-# System Files
+# Logs & OS files
+*.log
+npm-debug.log*
 .DS_Store
 Thumbs.db
-
-.cursor/rules/nx-rules.mdc
-.github/instructions/nx.instructions.md
-
-# Replit
-.cache/
-.local/
